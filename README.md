@@ -7,13 +7,19 @@
 Entry for the make.fun bounty **"The Cold-Email Subject Line Formula"**:
 one reusable fill-in subject-line formula plus one filled example,
 fewer than 40 words total, judged pairwise on practicality,
-specificity and reusability.
+specificity, reusability and craft.
 
-`main.py` contains a 12-candidate workshop scored on reusability,
-open-rate plausibility, originality and word economy (generic
-"Quick question" clones penalised), picks the winner, asserts the
-word and character caps, and writes exactly that text to
-`/output/entry.txt`.
+The chosen line keys off a live job post — one public fact that
+proves research — and asks who is covering the vacant role's key
+outcome meanwhile: a real interim gap, routed to one owner, with no
+unbacked result claimed.
+
+`main.py` holds the full workshop: 12 formula+example candidates
+scored on reusability, open-rate plausibility, originality and word
+economy, with generic "Quick question" clones penalised. It asserts
+the word cap (≤39) and character cap (≤280), checks every formula
+slot is present and filled in the example, and writes the entry to
+`/output/entry.txt` (override with `OUTPUT_PATH`).
 
 Run it:
 

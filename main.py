@@ -1,60 +1,77 @@
 #!/usr/bin/env python3
-"""The Cold-Email Subject Line Formula.
+"""The Cold-Email Subject Line Formula -- rebuilt entry.
 
-Gate (fresh kit RULES.txt): main.py writes one UTF-8 text of 1 to 280
-characters, not only white space, to /output/entry.txt. The task: one
-reusable fill-in subject-line formula plus one filled example, fewer
-than 40 words total, judged pairwise on practicality first, then
-specificity, reusability and craft. The example must read like
-something a busy stranger would actually open.
+Gate: write one UTF-8 text of 1-280 characters, not only white space,
+to /output/entry.txt. Task: one reusable fill-in subject-line formula
+plus one filled example, fewer than 40 words total, judged pairwise
+on practicality first, then specificity, reusability and craft.
 
-Workshop -- what gets a cold subject opened: proof it was written for
-this recipient (a trigger only they have), a small honest promise,
-and a curiosity gap that is real, not clickbait. Spam triggers kill
-it: FREE, caps, exclamation marks, guaranteed outcomes, and the
-generic "Quick question" frame every inbox already reads as a pitch.
-The formula's slots must force research, not just [Name], and the
-example must follow the formula word for word.
+What earns an open from a busy stranger: proof the line was written
+for them (a fact only their company has), a gap they personally feel,
+and a question they can answer by forwarding it to one owner. What
+kills it: unbacked outcome claims, caps/FREE/exclamation spam marks,
+and mail-merge clones ("Quick question", "[Name], more demos?") that
+every inbox already reads as a pitch. Slots must force research --
+a bare [Name] slot forces nothing.
 
-12 candidates, scored 1-5 on reusability (R), open-rate plausibility
-(O), originality (G) and word economy (W):
+Workshop: 12 formula+example pairs, scored 1-5 on reusability (R),
+open-rate plausibility (O), originality (G), word economy (W).
+Generic clones penalised on O and G.
 
- #  R O G W  formula -> example
- 1  5 4 4 5  [Company]'s [specific leak]? -> Acme's 14-day invoice lag?
- 2  5 5 3 4  Saw [trigger] at [Company] - [small fix]? -> Saw 3 SDR roles at Acme - ramp plan?
- 3  4 4 3 4  [Peer] cut [metric] [x%] - [Company] next? -> Loopwork cut churn 18% - Acme next?
- 4  5 4 4 4  Your [page] mentions [pain] - one idea -> Your pricing page mentions churn - one idea
- 5  4 2 1 5  [First name], [metric] at [Company]? -> Maya, reply rate at Acme? (generic clone)
- 6  5 4 3 4  Noticed [Company] [change] - worth [outcome]? -> Noticed Acme opened Austin - worth 12 demos?
- 7  4 2 2 5  [Company] + [outcome] in [timeframe]? -> Acme + 20 demos in 30 days? (unbacked promise)
- 8  5 1 0 5  Quick question about [Company] (stock clone, penalised)
- 9  5 5 4 3  Idea for [Company]'s [team] after [trigger] -> Idea for Acme's SDR team after the Austin launch
-10  5 4 4 5  [Trigger] at [Company]: [costly problem]? -> New VP Sales at Acme: pipeline gap?
-11  3 5 4 4  Made [asset] for [Company]'s [pain] -> Made a churn audit for Acme's onboarding
-12  4 3 3 4  [Number] [things] [Company] could fix this week -> 3 leaks Acme could fix this week
+ #  R O G W   formula -> example
+ 1  5 5 4 5   [Company] is hiring [role] - who owns [outcome] meanwhile?
+              -> Northwind is hiring RevOps - who owns forecast accuracy meanwhile?
+ 2  3 5 4 5   Found [defect] on [Company]'s [page]
+              -> Found a dead demo link on Northwind's pricing page
+ 3  5 4 3 4   Your [open role] posting mentions [pain] - want [asset]?
+              -> Your SDR posting mentions slow ramp - want our 14-day plan?
+ 4  4 4 4 5   Your [team] grew [x%] - did [process] keep up?
+              -> Your support team grew 40% - did QA keep up?
+ 5  4 4 2 4   [Peer] cut [metric] [x%] - relevant at [Company]?
+              -> Loopwork cut churn 18% - relevant at Northwind?
+ 6  4 4 5 5   [Trigger] + [constraint] = [risk]?
+              -> New warehouse + same support team = backlog?
+ 7  5 1 0 5   Quick question about [Company]      (stock clone, penalised)
+ 8  5 1 0 5   [First name], [outcome] for [Company]?  (mail-merge clone)
+ 9  4 2 1 5   [Company] + [outcome] in [timeframe]?   (unbacked promise)
+10  5 4 3 5   Who owns [problem] after [trigger]?
+              -> Who owns onboarding after Northwind's Austin launch?
+11  4 4 4 4   If [metric] slipped [x%], who hears first?
+              -> If activation slipped 10%, who hears first?
+12  3 4 4 4   [Number] [customers] mentioned [pain] this month
+              -> 3 customers mentioned slow onboarding this month
 
-Winner: a hybrid of #9 and #2. The trigger proves real research, the
-named team makes it land on one person's desk, "idea for" is a small
-promise with no claimed outcome, and the question invites without
-pressure. #11 is the most openable single line but reads as the
-classic made-this-for-you gimmick and demands a real asset per
-recipient, so it loses on practicality-as-spam and reusability.
-Slot names are descriptive ([specific trigger], [named team]) so the
-formula itself forces specificity on whoever fills it next.
+Winner: #1 (19/20). A live job post is one public fact anyone can
+verify in a minute, yet it proves research; a vacancy means real
+work is uncovered right now, which is exactly the gap a seller can
+help with; and "who ... meanwhile?" routes to one owner without
+claiming any result. #6 is more original but needs two researched
+facts and reads gimmicky; #2 and #12 open well but demand a defect
+or customer data most senders lack; #7-#9 promise or clone.
 
-Revision after the first run (22 words, 132 chars, gate-clean):
-"the Austin launch" could read as a product launch; "the Austin
-office launch" makes the trigger unambiguous -- a new territory is
-exactly when an SDR team needs pipeline, so the relevance reads at
-a glance. One extra word, still far under the 40-word cap.
+Refinement after scoring: "who owns" -> "who's covering", because
+during a vacancy the work is covered interim, not owned -- that
+interim pain is the point, and it sounds like a person asking, not
+a template. Slot "[outcome]" -> "[key outcome]" so the next sender
+must name a metric (forecast accuracy), not a vague noun (growth);
+after the first run, "[role]" -> "[open role]" so the slot itself
+says to use a live vacancy, not any job title.
+
+Reusability check across industries, same skeleton:
+  Brightpath Dental is hiring a hygienist - who's covering recall
+  bookings meanwhile? / Transline is hiring dispatchers - who's
+  covering route planning meanwhile? Both stay specific and human.
+The RevOps example stays: forecast accuracy is a metric a VP Sales
+recognises as theirs at a glance. Example follows the formula
+word for word, every slot filled, no brackets left open.
 """
 
 import os
 from pathlib import Path
 
 ENTRY = (
-    "Formula: Saw [specific trigger] at [Company]: idea for [named team]?\n"
-    "Example: Saw the Austin office launch at Acme: idea for your SDR team?"
+    "Formula: [Company] is hiring [open role] — who's covering [key outcome] meanwhile?\n"
+    "Example: Northwind is hiring RevOps — who's covering forecast accuracy meanwhile?"
 )
 
 MAX_WORDS = 39  # task: fewer than 40 words total
@@ -66,11 +83,12 @@ def main() -> None:
     words = ENTRY.split()
     assert len(words) <= MAX_WORDS, f"{len(words)} words, cap is {MAX_WORDS}"
     assert 1 <= len(ENTRY) <= MAX_CHARS, f"{len(ENTRY)} chars, cap is {MAX_CHARS}"
-    assert "[specific trigger]" in ENTRY and "[Company]" in ENTRY
-    assert "[named team]" in ENTRY, "formula slots must stay obvious"
+    for slot in ("[Company]", "[open role]", "[key outcome]"):
+        assert slot in ENTRY, f"formula slot {slot} must stay obvious"
     example = ENTRY.split("Example: ", 1)[1]
     assert "[" not in example, "example must fill every slot, none left open"
-    assert example.startswith("Saw ") and ": idea for " in example
+    assert example.startswith("Northwind is hiring RevOps")
+    assert "who's covering forecast accuracy meanwhile?" in example
     ENTRY.encode("utf-8")  # gate requires UTF-8; fail here, not at scoring
     out = Path(os.environ.get("OUTPUT_PATH", "/output/entry.txt"))
     out.parent.mkdir(parents=True, exist_ok=True)
